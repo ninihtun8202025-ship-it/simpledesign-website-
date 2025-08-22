@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(gray);
+      color: white;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h2 {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav a {
+      margin-left: -200px;
+      padding-right:300px;
+      text-decoration: none;
+      color: white;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color:lightgreen;
+			text-shadow:1px 1px black;
+			
+			
+			font-weight:bold;
+			/*border-bottom: 1px solid pink ;*/
+			
+
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 60px;
+    }
+
+    .hero-text {
+      flex: 1;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      margin: 10px 0;
+    }
+
+    .hero-text p {
+      margin: 15px 0;
+      line-height: 1.6;
+      font-size: 16px;
+      max-width: 500px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      margin-top: 15px;
+      border-radius: 25px;
+      border: none;
+      background: #ffcc00;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: #ffaa00;
+    }
+
+    .hero-image {
+      flex: 1;
+      text-align: center;
+    }
+
+    .hero-image img {
+      width: 250px;
+    }
+
+    /* Services */
+    .services {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 60px;
+      gap: 20px;
+    }
+
+    .card {
+      background: #0e1a2b;
+      padding: 20px;
+      border-radius: 15px;
+      width: 100%;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      background: #132542;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: #00c6ff;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #ddd;
+      line-height: 1.5;
+      margin-bottom: 10px;
+    }
+
+    .card a {
+      font-size: 14px;
+      color: #ffcc00;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+   
+    <header>
+     <h1 style="margin-top:-170px;margin-left:-180px;">
+  <span style="color: white;">CREATIVE</span><span style="color: #00FF90;">PLAYER</span>
+</h1>
+
+      <nav>
+        <a href="Home.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Project.html">Project</a>
+        
+        <a href="Contact.html">Contact</a>
+      </nav>
+    </header>
+
+    
+    <section class="hero">
+      <div class="hero-text">
+        <p>Designer & Developer</p>
+        <h1>Ni Ni Htun</h1>
+        <p>Failure is the condiment that gives success.</p>
+        <a href="Contact.html" class="btn">Contact Me</a>
+      </div>
+      <div class="hero-image">
+        <img src="image/girl.webp">
+      </div>
+    </section>
+
+    
+    <section class="about">
+      <h2>Know Me More</h2>
+      <p>
+        Hi, I'm <b>Ni Ni Htun</b>, a designer & developer with a passion for web design. 
+        I enjoy developing simple, clean, and slick websites that provide real value to the end user.
+      </p>
+      <a href="About.html" class="btn">About Me</a>
+    </section>
+
+    
+    <section class="services">
+      <div class="card">
+        <h3>Logo Design</h3>
+        <p>Specialized in front-end and back-end development with clean code and strong functionality.</p>
+        <a href="#">Read More →</a>
+      </div>
+      <div class="card">
+        <h3>Traffic Solution</h3>
+        <p>Need a project completed by an expert? Let’s go! Access a human resources consultant to answer questions.</p>
+        <a href="#">Read More →</a>
+      </div>
+      <div class="card">
+        <h3>Web Page Design</h3>
+        <p>Creating responsive and engaging designs that provide the best experience to users.</p>
+        <a href="#">Read More →</a>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>

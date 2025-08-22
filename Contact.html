@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style type="text/css">
+		.container{
+height:300px;
+width:100%;
+
+
+		}
+		
+		.header{
+			position:absolute;
+			height:150px;
+			top:5%;
+			left:3%;
+			width:100%;
+			/*background-color:yellow;*/
+
+		}
+		.logo{
+			position:absolute;
+			left:10px;
+			
+		}
+		.menu{
+			position:absolute;
+			left:250px;
+			width:60%;
+			height:35px;
+			/*background-color:lightgrey;*/
+			text-shadow:1px 1px black;
+
+
+		}
+		.menu nav a{
+			
+			font-size:15px;
+			/*border-radius:20px;
+			border:dashed;
+			background-color:gray;*/
+			
+			color:white;
+			
+			
+			
+
+		}
+		.menu nav a:hover{
+			
+			
+			color:lightgreen;
+			text-shadow:1px 1px black;
+			
+			
+			font-weight:bold;
+			border-bottom: 3px solid pink ;
+
+			
+		}
+		nav{
+			display:flex;
+			justify-content:space-around;
+		}
+		a{
+			text-decoration:none;
+			padding:5px;
+		}
+		
+		.title{
+			position:absolute;
+			left:180px;
+			top:300px;
+			font-size:50px;
+			color:white;
+			padding:10px;
+			
+			font-weight:bold;
+		}
+		.subtitle{
+			position:absolute;
+			left:150px;
+			top:400px;
+			font-size:22px;
+			color:white;
+			font-weight:bold;
+			text-align:center;
+			
+		}
+		.but{
+	border:solid lightblue;
+			width:100px;
+			height:35px;
+			
+			color:green;
+			padding-top:-100px;
+			padding-top:10px;
+			margin-left:450px;
+			
+
+}
+.but:hover{
+	border-radius:double ;
+	border-color: lightgreen;
+	
+}
+.t{
+			float:left;
+			width:300px;
+			height:400px;
+			color:black;
+			border-radius:30px;
+			background-image:url(image/ttr.avif);
+			margin-left:20px;
+			font-size:20px;
+			text-align:justify;
+			margin-top:850px;
+
+
+		}
+		#name{
+			border-color:lightgreen;
+			background-color:lightblue;
+			width:200px;
+			height:30px;
+			border-radius:10px;
+		}
+		#password{
+			border-color:lightgreen;
+			background-color:lightblue;
+			width:200px;
+			height:30px;
+			border-radius:10px;
+			
+
+		}
+		#area{
+			border-color:lightgreen;
+			background-color:lightblue;
+			width:200px;
+			height:30px;
+			border-radius:10px;
+			
+
+		}
+		#adress{
+			border-color:lightgreen;
+			background-color:lightblue;
+			width:200px;
+			height:30px;
+			border-radius:10px;
+
+		}
+		#phone{
+			
+			border-color:lightgreen;
+			background-color:lightblue;
+			width:200px;
+			height:30px;
+			border-radius:10px;
+			
+		}
+		.images img{
+
+
+			box-shadow: 0px 8px 8px 0px ;
+			border-image:0px 8px 8px 0px #668877; 
+		}
+		.vl {
+  border-left: 2px solid lavenderblush;
+  height: 450px;
+  position: absolute;
+  left: 50%;
+  margin-left: -3px;
+  top:300px;
+  
+
+}
+		
+			
+	</style >
+	<script type="text/javascript">
+		function check()
+		{
+			returnvalue=true;
+			txtname=document.getElementById("name").value;
+			txtpassword=document.getElementById("password").value;
+			txtadress=document.getElementById("adress").value;
+			txtarea=document.getElementById("area").value;
+			txtphone=document.getElementById("phone").value;
+			message="";
+			if((txtname==null)||(txtname==""))
+			{
+				returnvalue=false;
+				message="Name must be Empty\n";
+				
+			}
+			if((txtpassword==null)||(txtpassword==""))
+
+			{
+				returnvalue=false;
+				message+="Passord must be entered\n"
+				
+			}
+			if((txtadress==null)||(txtadress==""))
+
+			{
+				message+="address must be entered\n";
+				returnvalue=false;
+				
+			}
+			if((txtarea==null)||(txtarea==""))
+
+			{
+				message+="city must be entered\n";
+				returnvalue=false;
+				
+			}
+
+			if((txtphone==null)||(txtphone==""))
+
+			{
+				message+="email must be entered"
+				returnvalue=false;
+				//alert("Please fill something in adress")
+			}
+
+			if(returnvalue==true)
+				alert("success");
+			else
+				alert(message);
+			return returnvalue;
+
+
+		}
+
+
+	</script>
+
+
+</head>
+<body>
+<body bgcolor="gray">
+	<h1>
+  <span style="color: white;">CREATIVE</span><span style="color: #00FF90;">PLAYER</span>
+</h1>
+
+		
+			<img src="image/logo.webp" height="200px" width="250px" class="logo" style="border-radius:50%;margin-top:-50px;">
+			<div class="menu" style="margin-top:30px;" >
+				<nav>
+					<a href="Home.html"style="margin-left:30px;margin-right:-85px">HOME</a>
+					<a href="About.html"style="margin-left:30px;margin-right:-85px">ABOUT</a>
+					<a href="Project.html">PROJECTS</a>
+					<a href="Contact.html"margin-right="500px"style="margin-left:-65px;margin-right:170px">CONTACT</a>
+					
+				</nav>
+				
+			</div>
+			<div class="vl"></div>
+			
+			<div style="font-size:50px; margin-top:200px; margin-left:600px; text-shadow:1px 1px yellow; color:white;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Contact Me</div>
+			<hr style="width:515px; margin-left:650px;"><br>
+			<div class="images"><img src="image/staffs.jpg" height="350px" width="500px"></div>
+			<div style="margin-top:-600px;">
+			
+			<form onsubmit="return check()" action="login.html" style="color:white;font-size:20px;text-shadow:1px 1px black;margin-left:400px;">
+
+	<div style="padding-left:200px;">
+	<div style="margin-top:300px;margin-left:250px;"><label>First Name</label>
+	<input type="name" placeholder="Fill first name" id="name" size="25px" style="margin-left:100px;"></div>
+
+<div style="margin-top:20px;margin-left:250px;">Last Name<label></label>
+	<input type="name" placeholder="Fill last name" id="password" size="25px" style="margin-left:100px;"></div>
+
+	<div style="margin-top:20px;margin-left:250px;"><label>City</label>
+	<input type="name" id="area" style="margin-left:152px;"></div>
+
+	<div style="margin-top:20px;margin-left:250px;"><label>Adress</label>
+	<input type="name" text="name" id="adress"  style="margin-left:130px;"></div>
+	<div style="margin-top:20px; margin-left:250px;"><label>Email</label>
+	<input type="name" text="name"id="phone"  style="margin-left:140px;"></div>
+
+	</div>
+	
+	<input type="submit" name="submit" style="margin-left:600px; margin-top:50px;">
+
+</form>
+</div>
+
+
+	
+	
+	
+
+	
+
+	
+	
+	
+	
+</body>
+</html>
